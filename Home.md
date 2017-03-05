@@ -15,7 +15,7 @@ The journal is saved as JSON file which can be edited in ordinary text
 editor and easily converted to other formats of your choice.
 
 ### Installation
-Exj is written using `kivy` library, which is necessary to run the program.
+Exj is written using [Kivy](https://kivy.org/#home) library, which is necessary to run the program.
 
 On **Debian GNU/Linux**:
 ```bash
@@ -25,7 +25,16 @@ cd /your-folder/exj
 python main.py
 ```
 
-On **Android** device:
+On **Android** device:  
+Currently, no precompiled package exists. 
+It is possible to run the program
+using [Kivy Launcher](https://play.google.com/store/apps/details?id=org.kivy.pygame&hl=ru).
+
+1. Install [Kivy Launcher](https://play.google.com/store/apps/details?id=org.kivy.pygame&hl=ru) from Google Play.
+2. Locate `kivy` folder on your device ( e.g. `/storage/emulated/0/kivy` ).
+2. Download Exj sources and move the `exj` folder into `kivy` folder. 
+3. Run Kivy Launcher and select Exj. 
+
 ### Motivation
 My initial goal for this program has been to automate the process of
 construction of a training program and making easy to follow it.
