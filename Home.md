@@ -26,9 +26,8 @@ python main.py
 ```
 
 On **Android** device:  
-Currently, no precompiled package exists. 
-It is possible to run the program
-using [Kivy Launcher](https://play.google.com/store/apps/details?id=org.kivy.pygame&hl=ru).
+Currently, there is no precompiled package exists, and the simplest way to run the program
+is by using [Kivy Launcher](https://play.google.com/store/apps/details?id=org.kivy.pygame&hl=ru).
 
 1. Install [Kivy Launcher](https://play.google.com/store/apps/details?id=org.kivy.pygame&hl=ru) from Google Play.
 2. Locate `kivy` folder on your device ( e.g. `/storage/emulated/0/kivy` ).
