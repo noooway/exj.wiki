@@ -14,6 +14,8 @@ Common gym exercises are supported out of the box, other types can be added if n
 The journal is saved as JSON file which can be edited in ordinary text
 editor and easily converted to other formats of your choice.
 
+### Installation
+
 ### Motivation
 My initial goal for this program has been to automate the process of
 construction of a training program and making easy to follow it.
