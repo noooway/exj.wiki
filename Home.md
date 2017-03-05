@@ -15,7 +15,17 @@ The journal is saved as JSON file which can be edited in ordinary text
 editor and easily converted to other formats of your choice.
 
 ### Installation
+Exj is written using `kivy` library, which is necessary to run the program.
 
+On **Debian GNU/Linux**:
+```bash
+sudo apt-get install python2-kivy
+git clone https://github.com/noooway/exj /your-folder/
+cd /your-folder/exj
+python main.py
+```
+
+On **Android** device:
 ### Motivation
 My initial goal for this program has been to automate the process of
 construction of a training program and making easy to follow it.
