@@ -5,8 +5,8 @@ flexible enough to serve as a substitute for the pen and paper, yet providing
 some additional conveniences and automation.
 
 With the current version of the program, it should be possible to store
-a sequence of training sessions and exercises you perform. Besides, the
-current functionality should be sufficient for creating and following simple
+a sequence of training sessions and exercises you perform. Besides, the 
+functionality should be sufficient for creating and following simple
 cyclic training programs.
 
 Common gym exercises are supported out of the box, other types can be added if necessary.
