@@ -11,7 +11,7 @@ cyclic training programs.
 
 Common gym exercises are supported out of the box, other types can be added if necessary.
 
-The journal is saved as JSON file which can be edited in ordinary text
+The journal is saved as a JSON file which can be edited in an ordinary text
 editor and easily converted to other formats of your choice.
 
 ### Installation
