@@ -26,7 +26,7 @@ python main.py
 ```
 
 On **Android** device:  
-Currently, there is no precompiled package exists, and the simplest way to run the program
+Currently, no precompiled package exists, and the simplest way to run the program
 is by using [Kivy Launcher](https://play.google.com/store/apps/details?id=org.kivy.pygame&hl=ru).
 
 1. Install [Kivy Launcher](https://play.google.com/store/apps/details?id=org.kivy.pygame&hl=ru) from Google Play.
