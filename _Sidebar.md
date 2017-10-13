@@ -4,3 +4,4 @@
 * [Current Functionality](https://github.com/noooway/exj/wiki/Current-Functionality)  
 * [Installation](https://github.com/noooway/exj/wiki/Installation)  
 * [Advanced Usage](https://github.com/noooway/exj/wiki/Advanced-Usage)
+* [Code Structure](https://github.com/noooway/exj/wiki/Code-Structure)
