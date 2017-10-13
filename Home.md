@@ -1,5 +1,7 @@
 Exj is intended to simplify the maintenance of a workout journal.
 
+[several screenshots]
+
 It is not bound to any particular sports or activity and tries to be 
 flexible enough to serve as a substitute for the pen and paper, yet providing
 some additional conveniences and automation.
