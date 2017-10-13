@@ -1,6 +1,6 @@
 * [Home](https://github.com/noooway/exj/wiki)  
 * [Motivation and Goals](https://github.com/noooway/exj/wiki/Motivation-and-Goals)  
 * [Alternatives](https://github.com/noooway/exj/wiki/Alternatives)  
-* [How It Works](https://github.com/noooway/exj/wiki/How-It-Works)  
+* [Current Functionality](https://github.com/noooway/exj/wiki/Current-Functionality)  
 * [Installation](https://github.com/noooway/exj/wiki/Installation)  
 * [Advanced Usage](https://github.com/noooway/exj/wiki/Advanced-Usage)
