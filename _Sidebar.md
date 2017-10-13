@@ -2,5 +2,5 @@
 * [Motivation and Goals](https://github.com/noooway/exj/wiki/Motivation-and-Goals)  
 * [Alternatives](https://github.com/noooway/exj/wiki/Alternatives)  
 * [How It Works](https://github.com/noooway/exj/wiki/How-It-Works)  
-* [Installation](https://github.com/noooway/exj/Installation)  
+* [Installation](https://github.com/noooway/exj/wiki/Installation)  
 * [Advanced Usage](https://github.com/noooway/exj/wiki/Advanced-Usage)
