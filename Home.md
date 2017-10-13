@@ -16,13 +16,7 @@ editor and easily converted to other formats of your choice.
 
 
 
-### How does it work
-The training journal consists of training sessions (trainings for short), each training
-consists of exercises. Some additional data is also saved, such as time of the start of the training
-and it's duration.
 
-### Alternatives
-todo: lots of them. add a comparison table.
 
 ### Adding New Exercises and Programs
 Exercises and programs, known to Exj, are stored in json files.
