@@ -1,9 +1,8 @@
-My ultimate goal for Exj to compose individualized training programs for specific goals and 
-athletic level and simplify maintenance of training journal.
+My goal for Exj has been to automate generation of workout programs and enforce user to stick to one.
+The training programs should be based on sound principles and should be tailored to specific goals and 
+athletic level of the trainee. One of the main goals I hope to achieve is possibility to exactly predict results of the program in terms of endurance or strength gain, weight loss, etc (provided one follows the program).
 
-_Motivation
-My initial goal for this program has been to automate the process of
-construction of a training program and making easy to follow it.
-One of the main requirements I have is that the programs should give predictable results,
-provided one follows them.
-So far, this goal has not been reached._
+As a side effect, such goals require to provide means to maintain workout journal.
+
+
+
