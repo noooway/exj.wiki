@@ -1,5 +1,6 @@
 Exj is intended to simplify maintenance of a workout journal.
 
+Below are several screenshots of the current prototype version:
 <p align="center">
 <a href="https://github.com/noooway/exj/blob/master/doc/exj_main.png"><img src="https://github.com/noooway/exj/blob/master/doc/exj_main.png" width="300"/></a>
 <a href="https://github.com/noooway/exj/blob/master/doc/deadlift_input.png"><img src="https://github.com/noooway/exj/blob/master/doc/deadlift_input.png" width="300"/></a>
