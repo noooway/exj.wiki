@@ -1,8 +1,11 @@
 Exj is intended to simplify maintenance of a workout journal.
 
 <p align="center">
-<a href="https://github.com/noooway/exj/wiki/Current-Functionality"><img src="https://github.com/noooway/exj/blob/master/doc/exj_main.png" width="300"/></a>
-<a href="https://github.com/noooway/exj/wiki/Current-Functionality"><img src="https://github.com/noooway/exj/blob/master/doc/deadlift_input.png" width="300"/></a>
+<a href="https://github.com/noooway/exj/wiki/Current-Functionality"><img src="https://github.com/noooway/exj/blob/master/doc/exj_main.png" width="400"/></a>
+<a href="https://github.com/noooway/exj/wiki/Current-Functionality"><img src="https://github.com/noooway/exj/blob/master/doc/deadlift_input.png" width="400"/></a>
+<br>
+<a href="https://github.com/noooway/exj/wiki/Current-Functionality"><img src="https://github.com/noooway/exj/blob/master/doc/exc_list.png" width="400"/></a>
+<a href="https://github.com/noooway/exj/wiki/Current-Functionality"><img src="https://github.com/noooway/exj/blob/master/doc/simple_programs.png" width="400"/></a>
 </p>
 
 It is not bound to any particular sports or activity and tries to be 
