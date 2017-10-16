@@ -9,7 +9,7 @@ Below are several screenshots of the current prototype version:
 <a href="https://github.com/noooway/exj/blob/master/doc/simple_programs.png"><img src="https://github.com/noooway/exj/blob/master/doc/simple_programs.png" width="300"/></a>
 </p>
 
-It is not bound to any particular sports or activity and tries to be 
+Exj is not bound to any particular sports or activity and tries to be 
 flexible enough to serve as a substitute for the pen and paper, yet providing
 some additional conveniences and automation.
 
