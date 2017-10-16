@@ -19,7 +19,7 @@ add another JSON file similar to [`metric.json`](https://github.com/noooway/exj/
 and place it into [`exercises_and_metrics_library`](https://github.com/noooway/exj/tree/master/exercises_and_metrics_library) folder or it's sub-folder.
 
 Names of exercises can be arbitrary, but avoid identical names.
-The type of the exercise should be one of the classes defined in the [`exercises_and_metrics_types`](https://github.com/noooway/exj/tree/master/exercises_and_metrics_types) folder.
+The type of the exercise should be one of the classes defined in the [`exercises_and_metrics_types`](https://github.com/noooway/exj/tree/master/exercises_and_metrics_types) folder (`*.py` files without `*Widget` suffix).
 
 
 A simple program is a list of trainings each one consisting of several exercises. 
