@@ -21,4 +21,4 @@ cyclic training programs.
 Common gym exercises are supported out of the box, other types can be added if necessary.
 
 JSON file format is used to store the exercise journal on a disk. 
-This allows to use an ordinary text editor to view it and easily converted to other formats.
+This allows to use an ordinary text editor to view it and easily convert to other formats.
