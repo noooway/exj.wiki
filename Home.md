@@ -1,12 +1,15 @@
-Exj is intended to simplify the maintenance of a workout journal.
+Exj is intended to simplify maintenance of a workout journal.
 
-[several screenshots]
+<p align="center">
+<a href="https://github.com/noooway/exj/wiki/Current-Functionality"><img src="https://github.com/noooway/exj/blob/master/doc/exj_main.png" width="300"/></a>
+<a href="https://github.com/noooway/exj/wiki/Current-Functionality"><img src="https://github.com/noooway/exj/blob/master/doc/deadlift_input.png" width="300"/></a>
+</p>
 
 It is not bound to any particular sports or activity and tries to be 
 flexible enough to serve as a substitute for the pen and paper, yet providing
 some additional conveniences and automation.
 
-With the current version of the program, it should be possible to store
+With the current version of the program it should be possible to store
 a sequence of training sessions and exercises performed. Besides, the 
 functionality should be sufficient for creating and following simple
 cyclic training programs.
