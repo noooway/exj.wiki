@@ -2,4 +2,4 @@ Lots of [mobile apps](https://play.google.com/store/apps/collection/search_resul
 
 todo: move a comparison table from hdd to googledocs
 
-From free and open-source, [Styrkur](https://f-droid.org/packages/com.styrkurapp.app/) is probably closest to what I have in mind. 
+From free and open-source programs, [Styrkur](https://f-droid.org/packages/com.styrkurapp.app/) is probably closest to what I have in mind. 
