@@ -1,15 +1,25 @@
 ### Adding New Exercises and Programs
-Exercises and programs, known to Exj, are stored in json files.
-It is possible to add custom exercises and programs.
+All exercises and programs known to Exj are stored in JSON files.
+It makes it relatively easy to add custom exercises and programs.
 
-To add new exercises into Exercises list, modify the following json-template:
+To add new exercises into Exercises list, modify [`exercises_and_metrics_library/common_exercises.json`](https://github.com/noooway/exj/blob/master/exercises_and_metrics_library/common_exercises.json) or 
+add another JSON file similar to [`metric.json`](https://github.com/noooway/exj/blob/master/exercises_and_metrics_library/metrics.json)
+
 ```json
-insert example
+{
+    "category": "Metrics",
+    "exercises": [
+	{
+	    "name": "Weight",
+	    "exercise_type": "MetricSingle"
+	}
+    ]
+}
 ```
-and place the resulting file into `exercises_and_metrics_library` folder. (Sub-folders are supported.)
+and place it into [`exercises_and_metrics_library`](https://github.com/noooway/exj/tree/master/exercises_and_metrics_library) folder or it's sub-folder.
 
-Names of exercises can be arbitrary, but watch out for situation when several exercises with identical names exist.
-The type of the exercise should be of the classes defined in the `exercises_and_metrics_types` folder.
+Names of exercises can be arbitrary, but avoid identical names.
+The type of the exercise should be one of the classes defined in the [`exercises_and_metrics_types`](https://github.com/noooway/exj/tree/master/exercises_and_metrics_types) folder.
 
 
 A simple program is a list of trainings each one consisting of several exercises. 
