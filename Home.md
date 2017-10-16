@@ -1,11 +1,11 @@
 Exj is intended to simplify maintenance of a workout journal.
 
 <p align="center">
-<img src="https://github.com/noooway/exj/blob/master/doc/exj_main.png" width="300"/>
-<img src="https://github.com/noooway/exj/blob/master/doc/deadlift_input.png" width="300"/>
+<a href="https://github.com/noooway/exj/blob/master/doc/exj_main.png"><img src="https://github.com/noooway/exj/blob/master/doc/exj_main.png" width="300"/></a>
+<a href="https://github.com/noooway/exj/blob/master/doc/deadlift_input.png"><img src="https://github.com/noooway/exj/blob/master/doc/deadlift_input.png" width="300"/></a>
 <br>
-<img src="https://github.com/noooway/exj/blob/master/doc/exc_list.png" width="300"/>
-<img src="https://github.com/noooway/exj/blob/master/doc/simple_programs.png" width="300"/>
+<a href="https://github.com/noooway/exj/blob/master/doc/exc_list.png"><img src="https://github.com/noooway/exj/blob/master/doc/exc_list.png" width="300"/></a>
+<a href="https://github.com/noooway/exj/blob/master/doc/simple_programs.png"><img src="https://github.com/noooway/exj/blob/master/doc/simple_programs.png" width="300"/></a>
 </p>
 
 It is not bound to any particular sports or activity and tries to be 
