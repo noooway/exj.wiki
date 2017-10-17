@@ -15,7 +15,7 @@ Exercises can be added by “Add exercise” button.
 **2) View the saved exercises in the journal**
 
 <p align="center">
-<img src="https://github.com/noooway/exj/blob/master/doc/training_journal.png" width="500"/>
+<img src="https://github.com/noooway/exj/blob/master/doc/training_journal.png" width="700"/>
 </p>
 
 1. Press “View progress” button
