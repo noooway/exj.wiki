@@ -28,3 +28,11 @@ Currently, only simple cyclic programs such as two-day split are supported.
 5. Name of the current program is displayed below the “Follow the plan”. 
 6. List of exercises should be generated according to selected program.
 
+4) It is possible to add metrics to the training  
+Metrics are treated similarly to exercises.
+
+1. Current training exercise screen.
+2. "Weight" metric is available in the list of exercises.
+3. Weighting is added to the screen with exercises. 
+
+
