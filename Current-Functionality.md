@@ -21,3 +21,10 @@ Exercises can be added by “Add exercise” button.
 **3) It is possible to select training program**  
 Currently, only simple cyclic programs such as two-day split are supported. 
 
+1. "Compose training plan” to select a training program.
+2. In ideal case the user should be able to select preferred activity (running, gym, swimming, etc) and specific goal he wants to achieve (“Program for specific goals”). After that, the program should generate a bunch of training days with specific exercises, set, reps and other details. Currently such functionality is not supported and training program consist only of list of exercises (“Simple programs”).
+3. List of available training programs and training days.
+4. When the program is chosen, it is possible to start training according to program instead of unplanned training (“Start exercising” -> “Follow the plan”).
+5. Name of the current program is displayed below the “Follow the plan”. 
+6. List of exercises should be generated according to selected program.
+
