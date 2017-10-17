@@ -42,7 +42,7 @@ Currently, only simple cyclic programs such as two-day split are supported.
 Metrics are treated similarly to exercises.
 
 <p align="center">
-<img src="https://github.com/noooway/exj/blob/master/doc/training_with_metric.png" width="500"/>
+<img src="https://github.com/noooway/exj/blob/master/doc/training_with_metric.png" width="700"/>
 </p>
 
 1. Current training exercise screen.
@@ -53,7 +53,7 @@ Metrics are treated similarly to exercises.
 Currently, though, it is not very useful.
 
 <p align="center">
-<img src="https://github.com/noooway/exj/blob/master/doc/specific_ex_statistics.png" width="500"/>
+<img src="https://github.com/noooway/exj/blob/master/doc/specific_ex_statistics.png" width="700"/>
 </p>
 
 1. “View progress”
