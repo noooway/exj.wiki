@@ -35,4 +35,11 @@ Metrics are treated similarly to exercises.
 2. "Weight" metric is available in the list of exercises.
 3. Weighting is added to the screen with exercises. 
 
+5) Progress and statistics for selected exercises can be displayed 
+Currently, though, it is not very useful.
+
+1. “View progress”
+2. “Statistics for specific exercise”
+3. “Select exercise”
+4. Exercise statistics is displayed. The way it is displayed should be different depending on the exercise type. E.g., time and distance for running, set/reps/weights for the iron, etc. 
 
