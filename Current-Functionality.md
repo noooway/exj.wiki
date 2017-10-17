@@ -6,7 +6,7 @@
 2. In the simplest case, the training program is not required ( “Unplanned training” ).
 3. Current training exercises are displayed. The screen is empty in the beginning. 
 Exercises can be added by “Add exercise” button.
-4. List of available exercises. It is possible to select the necessary one.
+4. List of available exercises.
 5. The exercise is added to the training screen and ready for input.  
 6. When training is finished the data can be added to the journal (“Save and go back”) or discarded (“Discard”).
 
